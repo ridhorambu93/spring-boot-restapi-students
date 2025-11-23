@@ -52,4 +52,5 @@ Contributions are welcome! Please feel free to open an issue or submit a pull re
 ✨ Acknowledgments
 [Spring Boot] for building the application framework.
 [H2 Database] for providing a lightweight database solution.
-Lifelong Learning & Happy coding! 😊
+<br><br>
+📚 **Lifelong Learning & Happy coding! 😊**
